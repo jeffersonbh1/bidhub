@@ -1,0 +1,3 @@
+Admin: admin@bidhub.com / admin123
+Comprador: buyer@bidhub.com / buyer123
+Fornecedor: supplier@bidhub.com / supplier123
